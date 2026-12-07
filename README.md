@@ -92,7 +92,8 @@ data/             cleaned inputs (components.csv, prices.csv), codebook, example
 functions/        the simulator: equations, life models, planning, statistics (all tested)
 code/             01 clean data, 02 run the simulator
 analysis/         report analyses and plotnine figures (only call functions/)
-reports/          Preliminary Results and Financial Impacts tables, figures and key numbers
+reports/          tables, figures and key numbers for each report: preliminary_results/, financial_impacts/,
+                  rough_draft/, and final_report/ (the final report's plan and checklist: reports/final_report/README.md)
 results/          local outputs of simulator runs (git-ignored)
 tests/            known-answer and degenerate-case checks for every statistic
 ROADMAP.md        the single source of truth: approach, assumptions, equations, results, changelog
